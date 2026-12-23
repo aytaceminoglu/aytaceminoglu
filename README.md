@@ -14,15 +14,15 @@ I have 20+ years of software development experience, designing and building prod
 
 **Backend & data**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-334155?style=flat-square&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-334155?style=flat-square&logo=fastify&logoColor=white) ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-334155?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-334155?style=flat-square&logo=redis&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs) ![NestJS](https://img.shields.io/badge/NestJS-334155?style=flat-square&logo=nestjs&logoColor=E0234E) ![Fastify](https://img.shields.io/badge/Fastify-334155?style=flat-square&logo=fastify&logoColor=white) ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi) ![Go](https://img.shields.io/badge/Go-334155?style=flat-square&logo=go) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql) ![MongoDB](https://img.shields.io/badge/MongoDB-334155?style=flat-square&logo=mongodb) ![Redis](https://img.shields.io/badge/Redis-334155?style=flat-square&logo=redis)
 
 **Web & mobile**
 
-![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-334155?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-334155?style=flat-square&logo=expo&logoColor=white)
+![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-334155?style=flat-square&logo=react) ![Expo](https://img.shields.io/badge/Expo-334155?style=flat-square&logo=expo&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-334155?style=flat-square&logo=flutter&logoColor=54C5F8)
 
 **Infrastructure**
 
-![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-334155?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker) ![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux) ![CI/CD](https://img.shields.io/badge/CI%2FCD-334155?style=flat-square)
 
 ## Technical focus
 
