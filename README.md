@@ -10,12 +10,23 @@ I have 20+ years of software development experience, designing and building prod
 - **Zsoft** · Led development of TypeScript and Node.js services and REST APIs. Helped migrate existing systems toward microservices and led technical planning, API design, and code reviews.
 - **Byterise** · Built a cross-platform mobile app with React Native, Ignite, and Firebase.
 
+## Tech stack
+
+**Backend & data**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-334155?style=flat-square&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-334155?style=flat-square&logo=fastify&logoColor=white) ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-334155?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-334155?style=flat-square&logo=redis&logoColor=white)
+
+**Web & mobile**
+
+![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-334155?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-334155?style=flat-square&logo=expo&logoColor=white)
+
+**Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-334155?style=flat-square)
+
 ## Technical focus
 
 - **Architecture:** System design, multi-tenant applications, distributed systems, microservices, and Domain-Driven Design
-- **Backend and data:** TypeScript, Node.js, NestJS, Fastify, Python, FastAPI, PostgreSQL, MongoDB, and Redis
-- **Web and mobile:** React, Next.js, React Native, and Expo
-- **Infrastructure and delivery:** Docker, AWS, Linux, and CI/CD
 - **AI engineering:** Multi-agent systems, agent orchestration, Model Context Protocol (MCP), and spec-driven development
 
 [LinkedIn](https://www.linkedin.com/in/aytaceminoglu/) · [Email](mailto:aytaceminoglu@gmail.com)
